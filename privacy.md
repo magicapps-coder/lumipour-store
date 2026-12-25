@@ -76,6 +76,11 @@ find defects. These services collect:
 - an installation identifier and, where available, the advertising identifier;
 - for a crash: the stack trace and the state of the App and the device at that moment.
 
+**When this starts:** where the law requires consent (see section 3), the App sends no usage statistics and no crash reports
+until you agree in Google's consent form. If you decline, they stay off and the game works the same. You can change your
+answer at any time in the App: Settings → Ad privacy choices. After you withdraw consent, collection stops. In other
+regions they are on from the start.
+
 We do not ask for your name, e-mail address or phone number, and the App does not send them to these services.
 
 Google processes this data as described in the [Google Privacy Policy](https://policies.google.com/privacy) and the
@@ -96,7 +101,7 @@ the product, the state of the purchase and its identifier.
 | Request | Recipient | Data sent |
 |---|---|---|
 | Ads and the consent form | Google AdMob | See section 3 |
-| Analytics and crash reports | Firebase, Google LLC | See section 4 |
+| Analytics and crash reports (after consent, where it is required) | Firebase, Google LLC | See section 4 |
 | Remote configuration (game settings and update notices) | Firebase Remote Config, Google LLC | Standard app and device identifiers |
 | Purchases and update checks | Google Play or the App Store | See section 5 |
 
